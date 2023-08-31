@@ -1,6 +1,6 @@
 package com.booleanbyte.wpplugin.worleycaves;
 
-import com.booleanbyte.wpplugin.worleycaves.layers.WorleyCavesLayer;
+import com.booleanbyte.wpplugin.worleycaves.layers.WorleyCaves;
 import org.pepsoft.worldpainter.layers.Layer;
 import org.pepsoft.worldpainter.plugins.AbstractPlugin;
 import org.pepsoft.worldpainter.plugins.LayerProvider;
@@ -18,7 +18,7 @@ public class WorleyCavesWPPlugin extends AbstractPlugin implements LayerProvider
         super(NAME, VERSION);
     }
 
-    private static final List<Layer> LAYERS = singletonList(WorleyCavesLayer.INSTANCE);
+    private static final List<Layer> LAYERS = singletonList(WorleyCaves.INSTANCE);
 
     @Override
     public List<Layer> getLayers() {

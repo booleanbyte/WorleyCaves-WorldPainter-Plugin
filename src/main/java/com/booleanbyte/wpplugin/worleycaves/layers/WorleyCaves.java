@@ -2,14 +2,12 @@ package com.booleanbyte.wpplugin.worleycaves.layers;
 
 import org.pepsoft.worldpainter.layers.Layer;
 
-import java.io.Serializable;
-
 import static org.pepsoft.worldpainter.layers.Layer.DataSize.NIBBLE;
 
-public class WorleyCavesLayer extends Layer {
+public class WorleyCaves extends Layer {
     private static final long serialVersionUID = 1L;
 
-    static final String ID = "com.booleanbyte.wpplugin.worleycaves.WorleyCavesLayer.v1";
+    static final String ID = "com.booleanbyte.wpplugin.worleycaves.WorleyCaves.v1";
 
     static final String NAME = "Worley Caves";
 
@@ -20,9 +18,9 @@ public class WorleyCavesLayer extends Layer {
     static final int PRIORITY = 20;
 
     // This needs to be last, otherwise the static fields are not yet initialised
-    public static final WorleyCavesLayer INSTANCE = new WorleyCavesLayer();
+    public static final WorleyCaves INSTANCE = new WorleyCaves();
 
-    private WorleyCavesLayer() {
-        super(ID, NAME, DESCRIPTION, DATA_SIZE, PRIORITY);
+    private WorleyCaves() {
+        super(ID, NAME, DESCRIPTION, DATA_SIZE, false, PRIORITY);
     }
 }
